@@ -1,0 +1,6 @@
+# PyCharm and Python environments
+.idea/
+venv/
+
+# Models
+models/
