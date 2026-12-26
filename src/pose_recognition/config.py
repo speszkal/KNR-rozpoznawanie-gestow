@@ -1,5 +1,3 @@
-from pip._internal import models
-
 CAMERA_INDEX = 0
 
 YOLO_MODEL_PATH = "../../models/yolo26n-pose.pt"

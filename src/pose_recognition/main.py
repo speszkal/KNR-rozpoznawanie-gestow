@@ -4,7 +4,7 @@ from ultralytics import YOLO
 
 #from pose_recognition.classifier import PoseClassifier
 from pose_recognition.config import CAMERA_INDEX, CONF_THRESHOLD, YOLO_MODEL_PATH, RF_ARTIFACT_PATH
-# pose_recognition.features import extract_features
+from pose_recognition.geometric_features import extract_features, FEATURE_NAMES
 
 
 @dataclass
@@ -21,9 +21,8 @@ class LoopState:
 
 
 def event_handler(state: LoopState, wait_ms: int = 1) -> None:
-    """Obsługuje klawisze z okna OpenCV i aktualizuje stan pętli."""
     key = cv2.waitKey(wait_ms) & 0xFF
-    if key == 255:  # brak wciśniętego klawisza
+    if key == 255:
         return
 
     if key == ord("q"):

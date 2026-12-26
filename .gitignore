@@ -4,3 +4,10 @@ venv/
 
 # Models
 models/
+
+# Agents
+AGENTS.md
+
+# Logs
+*.log
+log
